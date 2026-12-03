@@ -1,5 +1,10 @@
 # Secure Config Validator
 
+[![Release](https://img.shields.io/github/v/release/felipewatter/secure-config-validator)](https://github.com/felipewatter/secure-config-validator/releases/latest)
+
+> **Versionamento:** a versão do pacote consta em `package.json` e na release oficial. O comando `--version` da CLI ainda contém o literal histórico `1.1.0`; use o manifesto e a tag para identificar a versão instalada. Exemplos que exibem essa versão reproduzem a saída atual da CLI.
+
+
 [![CI](https://github.com/felipewatter/secure-config-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/felipewatter/secure-config-validator/actions/workflows/ci.yml)
 
 CLI de validação **offline** de configurações para projetos Node.js e outras aplicações. Identifica sinais de configuração insegura em arquivos **.env, .json, .yaml e .yml**, sem executar configurações, consultar a Internet ou imprimir os valores sensíveis encontrados.
